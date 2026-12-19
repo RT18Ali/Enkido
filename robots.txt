@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rt18ali.github.io/Enkido/sitemap.xml
